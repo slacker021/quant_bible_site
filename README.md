@@ -1,30 +1,32 @@
-# The Quant's Bible
-This is the second of three repositories dedicated to the _Quant's Bible_, a public and open-access knowledgebase containing rigorous mathematical foundations for independent quant researchers. This specific repository provides the web container that the viewer can see and interact with. 
+# Repository Abstract
+This is the second of two repositories dedicated to the _Quant's Bible_, a public and open-access knowledgebase containing rigorous mathematical foundations for independent quant researchers. This specific repository provides the web container that the viewer can see and interact with. Note that the other [repository](https://github.com/slacker021/quant_bible_notes.git) holds the markdown files and Lean proofs. 
 
-### Technical Specifications
+This repository is a [clone](https://github.com/oleeskild/obsidian-digital-garden.git) of the Obsidian Digital Garden plugin repository, which contains the raw files needed to start an empty web container that acts as a statistic site generator. The original Digital Garden SSG was created by *Ole Elskild Steensen*, and more information on its features can be found in the [Digital Garden Manual](https://docs.forestry.md/). 
 
-##### Primary Editor
-- The primary editor used to alter the notes is _Obsidian_, which is a free software used for note-taking. Obsidian uses Markdown documents that enable simple note formatting and organization.
-- For agentic workflows, _Google Antigravity_ is the IDE of choice for multi-agent coordination. 
+### Mandated Separation from Notes Repo
+It is worth noting that an attempt was made to merge this repository with the other that holds the notes and Lean files. However, the structure of the original Digital Garden repository by Steensen was only made to hold the web components. Adding the markdown and lean files led to the website being unable to deploy properly. As of now, a dedicated repository for the website is necessary. Aside from holding said web components for the SSG, this repository does not do anything else. Hence, this repository will not see much alterations aside from published being added/altered/removed. Most of the project activity can be seen in the markdown/lean repository. 
 
-##### Vercel
-The notes are hosted with the use of _Vercel_. 
+---
+# Technical Specifications
 
-##### Digital Garden
-In addition to Obsidian being the primary editor to organize the notes, the synchronization between the editor's local repository and Vercel's online servers is done with the _Digital Garden_ plugin. This is a free plugin that allows notes hosting without having to manually code all visual elements. Below are the specific extensions that were added to Digital Garden to extend its functionality, excluding core plugins that come with Digital Garden: 
+### Hosting via Vercel
+The notes are hosted with the use of _Vercel_, an agentic website development platform that enables easy hosting. More information on the deployment metrics can be found in the [deployment display](https://vercel.com/crapdosis/quant_notes) while the website itself is accessible via its [domain](https://quantnotes.vercel.app/). 
 
-**1. Extensions by Ole Eskild Steenses**
-- _Copy Code Button_ adds a copy button to every code block, enabling readers to easily copy the code they are reading rather than having to manually scroll through the code block.
+### Plugins
+In addition to the Digital Garden plugin for Obsidian, select sub-plugins are installed to add additional functionality. These plugins are considered different from the built-in plugins included in Digital Garden: 
+
+##### Extensions by Ole Eskild Steensen**
+- _Copy Code Button_ adds a copy button to every code block, enabling readers to easily copy the code they are reading rather than having to manually scroll through and select the code block, which usually results in the copied code being weirdly formatted. 
 - _Giscus Comments_ allows readers with Github accounts to comment on the page they are reading. This is useful for suggestions or spotting errors.
 - _Image Lightbox_ allows readers to click on any image and view it full-sized.
 - _Sidebar Controls_ allows readers to collapse the left sidebar, which provides a file tree that allows them to switch between various notes in the repository, and the right sidebar, which allows them to conveniently fast-forward or backward between various parts of the specific note they are reading.
 
-**2. Extensions by Kolten Bendickson**
-- _Appearance & Reading_ enables the rendering of 2D and 3D TikZ figures, with the figures being rendered as SVGs. 
+##### Extensions by Kolten Bendickson**
+- _Appearance & Reading_ enables the rendering of 2D and 3D [Easy-TikZ figures](https://community.obsidian.md/plugins/easy-tikz), with the figures being rendered as SVGs. This is a simplifed version of `LaTeX`-based `TikZ`, which is a package that [enables](https://tikz.net/) the rendering of scientific figures in `LaTeX` documents. 
 - _Clean Print_ adds a small print icon on the bottom-left that gives readers a:
 	- 	 Live layout preview to see how the page will look like before printing.
 	- 	 Study-sheet presets that allow for the alteration of size notes to account for reader's choice of paper used.
 	- 	 Option theme styling for readers who want it to be printed with the original look and colors (default print presets are white).
 	- 	 Styling and page numbering if the printed page is long.
--  _Reading Progress & Reusume_ provides a minimalist reading progress bar on the top of the UI, along with optional personote resume prompts.
+-  _Reading Progress & Reusume_ provides a progress bar on the top of the UI, along with optional per-note resume prompts. The reader can more easily track their progress with this one. 
 - _Resizable Panes & Reading Width_ gives accessible side-pane resizing, reversible collapse, and a live centered reading-width control.
